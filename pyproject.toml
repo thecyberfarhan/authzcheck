@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "authzcheck"
+version = "0.1.0"
+description = "Stateful broken-access-control (BOLA/BFLA) and business-logic tester with evidence-based findings"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Farhan Hussain" }]
+keywords = ["bola", "bfla", "idor", "broken-access-control", "business-logic",
+            "authorization", "api-security", "owasp", "sarif", "pentest", "appsec"]
+classifiers = [
+  "Environment :: Console",
+  "Intended Audience :: Information Technology",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Security",
+]
+dependencies = []
+
+[project.scripts]
+authzcheck = "authzcheck.cli:main"
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.urls]
+Source = "https://github.com/thecyberfarhan/authzcheck"
+
+[tool.setuptools]
+packages = ["authzcheck"]

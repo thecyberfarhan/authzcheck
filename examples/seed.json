@@ -1,0 +1,14 @@
+{
+  "scope": "127.0.0.1:8099",
+  "roles": {
+    "order": ["anonymous", "user", "manager", "admin"],
+    "admin": ["admin"]
+  },
+  "principals": {
+    "alice": { "role": "user",    "har": "alice.har", "tenant": "orgA" },
+    "bob":   { "role": "user",    "har": "bob.har",   "tenant": "orgA" },
+    "carol": { "role": "user",    "har": "carol.har", "tenant": "orgB" },
+    "mgr":   { "role": "manager", "har": "mgr.har",   "tenant": "orgA" },
+    "admin": { "role": "admin",   "har": "admin.har" }
+  }
+}
